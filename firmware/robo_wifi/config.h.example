@@ -1,0 +1,3 @@
+// Copy this file to config.h (same folder) and edit. config.h is git-ignored.
+#define WIFI_SSID "Robo_AP"
+#define WIFI_PASS "change-me-8chars"   // at least 8 characters
