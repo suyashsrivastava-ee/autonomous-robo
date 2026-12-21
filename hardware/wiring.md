@@ -1,4 +1,3 @@
-[wiring.md](https://github.com/user-attachments/files/36638580/wiring.md)
 # Wiring (Rev A)
 
 How the robot is wired today. Items marked **verify** were not stated explicitly and should be checked against the robot.
