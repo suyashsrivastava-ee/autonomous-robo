@@ -1,0 +1,4 @@
+firmware/**/config.h
+.DS_Store
+Thumbs.db
+*.bak
